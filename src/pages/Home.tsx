@@ -18,7 +18,8 @@ const Home = () => {
     font-nunito
     "
     >
-      <div className="flex justify-center items-center h-40 gap-4">
+      <div className="flex flex-col justify-center items-center h-100 gap-4 translate-y-10">
+        <img src="./src/assets/logo.png" className="w-[300px] drop-shadow-md"></img>
         <Button color="primary" size="small" title="Play" onClick={f1}></Button>
         <Button color="primary" size="small" title="Play" disabled={true} onClick={f1}></Button>
       </div>

@@ -15,7 +15,7 @@ interface ButtonProps {
 export const Button = (props: ButtonProps) => {
   const { size, color, title, onClick, disabled = false, children} = props;
   const defaultClass =
-    "flex items-center rounded-2 h-[40px] w-[max-content] px-4 py-2 cursor-pointer";
+    "flex items-center rounded-2 h-[40px] w-[max-content] px-4 py-2 cursor-pointer shadow-md";
 
   const classes = {
     colors: {

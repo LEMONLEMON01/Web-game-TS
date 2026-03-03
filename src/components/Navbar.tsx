@@ -3,13 +3,16 @@ import { Link, NavLink } from "react-router-dom";
 const Navbar = () => {
   return (
     <nav className="navbar font-nunito">
-      <div className="header flex bg-[#94c1fd] h-16">
-        <h1 className="logo">Web-game: Tamagotchi</h1>
-        <div className="nav-links flex flex-row">
+      <div className="header flex bg-[url('./src/assets/footer_pic.png')] h-16 bg-[length:1600px_auto] bg-no-repeat bg-right">
+        <div className="pl-4">
+          <img src="./src/assets/Title.png" width={320}></img>
+        </div>
+        
+        <div className="nav-links flex flex-row gap-10 items-center ml-auto justify-end pr-8">
           <NavLink 
             to="/" 
             className={({ isActive }) => 
-              isActive ? "nav-link active" : "nav-link"
+              `px-4 py-2 transition-colors ${isActive ? 'text-[#4C8DE4] font-bold bg-[#EEF4F8] rounded-xl shadow-md' : 'text-[#4C4AA0] hover:text-white'}`  
             }
             end
           >
@@ -18,7 +21,7 @@ const Navbar = () => {
           <NavLink 
             to="/about" 
             className={({ isActive }) => 
-              isActive ? "nav-link active" : "nav-link"
+              `px-4 py-2 transition-colors ${isActive ? 'text-[#4C8DE4] font-bold bg-[#EEF4F8] rounded-xl shadow-md' : 'text-[#4C4AA0] hover:text-white '}`
             }
           >
             About
@@ -26,7 +29,7 @@ const Navbar = () => {
           <NavLink 
             to="/contacts" 
             className={({ isActive }) => 
-              isActive ? "nav-link active" : "nav-link"
+              `px-4 py-2 transition-colors  ${isActive ? 'text-[#4C8DE4] font-bold bg-[#EEF4F8] rounded-xl shadow-md' : 'text-[#4C4AA0] hover:text-white'}`
             }
           >
             Contacts
@@ -34,7 +37,7 @@ const Navbar = () => {
           <NavLink 
             to="/authorization" 
             className={({ isActive }) => 
-              isActive ? "nav-link active" : "nav-link"
+              `px-4 py-2 transition-colors ${isActive ? 'text-[#4C8DE4] font-bold bg-[#EEF4F8] rounded-xl shadow-md' : 'text-[#4C4AA0] hover:text-white'}`
             }
           >
             Authorization
