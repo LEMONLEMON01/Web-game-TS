@@ -6,6 +6,9 @@ import Contacts from "./pages/Contacts.tsx";
 import Authorization from "./pages/Authorization.tsx";
 import Navbar from "./components/Navbar.tsx";
 import Footer from "./components/Footer.tsx";
+import Game from "./pages/Game.tsx";
+import Registration from "./pages/Registration.tsx";
+
 import {
   BrowserRouter,
   Routes,
@@ -26,6 +29,8 @@ function App() {
           <Route path="about" element={<About />} />
           <Route path="contacts" element={<Contacts />} />
           <Route path="authorization" element={<Authorization />} />
+          <Route path="game" element={<Game />} />
+          <Route path="registration" element = {<Registration/>}/>
         </Routes>
         <Footer></Footer>
       </BrowserRouter>
